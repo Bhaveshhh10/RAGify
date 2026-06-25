@@ -1,0 +1,15 @@
+Python is a high-level programming language.
+
+FastAPI is a modern web framework built using Python. It is very fast and easy to learn.
+
+Gemini is Google's Large Language Model. It can understand text, images and code.
+
+Embeddings convert text into vectors so that semantically similar text is close together.
+
+ChromaDB is a vector database that stores embeddings and performs similarity search.
+
+Retrieval Augmented Generation (RAG) retrieves relevant chunks from documents before asking the LLM to answer.
+
+Chunking divides a large document into smaller pieces.
+
+Overlapping chunks preserve context between neighbouring chunks.
